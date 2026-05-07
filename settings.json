@@ -1,0 +1,6 @@
+{
+  "apiKey": "",
+  "defaultModel": "claude-3-sonnet-20240229",
+  "anthropicBaseUrl": "https://api.anthropic.com",
+  "preferredProvider": "anthropic"
+}
